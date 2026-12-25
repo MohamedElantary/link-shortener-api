@@ -18,14 +18,6 @@ return new class extends Migration
             $table->unsignedBigInteger('clicks_count')->default(0);
             $table->timestamps();
             $table->index(['user_id', 'created_at']);
-//             •	id
-// •	user_id
-// •	original_url
-// •	slug
-// •	expires_at
-// •	is_active
-// •	created_at
-// •	updated_at
 
         });
     }
